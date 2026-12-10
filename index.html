@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Lorraine Marange | Front-end Developer & Founder</title>
+    <title>Lorraine Marange | Front-end Developer & Software Development Student</title>
     <style>
         body
         {
@@ -113,8 +113,6 @@ body {
   margin-bottom: 10px;
   color: #ccc;
 }
-
-/* 1. Pulse Button */
 .btn-pulse {
   padding: 8px 16px;
   background: #4CAF50;
@@ -143,14 +141,10 @@ body {
  0% { transform: rotate(0deg); }
  100% { transform: rotate(360deg); }
 }
-
 @keyframes float {
  0%, 100% { transform: translateY(0); }
  50% { transform: translateY(-10px); }
 }
- }
-
- /* 3. Card Flip */
  .flip-card {
   perspective: 1000px;
 }
@@ -177,8 +171,6 @@ body {
 .flip-card-back {
   transform: rotateY(180deg);
 }
-
-/* 5. Floating Icon */
 .floating {
   animation: float 2s ease-in-out infinite;
 }
@@ -186,9 +178,6 @@ body {
  0%, 100% { transform: translateY(0); }
  50% { transform: translateY(-10px); }
 }
-
-/* 6. Glow Effect */
-
 .glow-box {
   color: #4CAF50;
   background: #1a1a1a;
@@ -197,14 +186,11 @@ body {
   text-align: center;
   font-weight: bold;
   display: block;
-
   transition: box-shadow 0.3s ease;
 }
-
 .glow-box:hover, .glow-box:active {
   box-shadow: 0 0 20px #4CAF50, 0 0 40px #4CAF50;
 }
-  
 @keyframes spin {
  0% { transform: rotate(0deg); }
  100% { transform: rotate(360deg); }
@@ -253,7 +239,6 @@ body {
 .glow:hover {
   text-shadow: 0 0 20px #4CAF50;
 }
- }
     </style>
 </head>
 <body>
@@ -271,12 +256,120 @@ body {
         <span class="tag">GA4</span>
     </p> 
 
-    
-<!-- === PROJECTS #1-16 SECTION START === -->
+<!-- === PROJECTS REORDERED - BEST ON TOP === -->
 <section id="projects">
-  <h2 class="section-title">Projects <span class="badge">16 Complete</span></h2>
+  <h2 class="section-title">Projects <span class="badge">17 Complete</span></h2>
 
-  <!-- Project #1: First Portfolio Website -->
+  <!-- BEST #1 - Project #10: Mavis Cares and Nurses - NEW WEBSITE -->
+  <div class="project-card">
+    <h3>Project #10: Mavis Cares and Nurses</h3>
+        <p>Professional healthcare website with live booking system for home nursing services in Johannesburg. Named after my mom, Mavis. Compassionate Home Care You Can Trust - with quote form, WhatsApp and Call booking.</p>
+        <p><strong>Tech:</strong> HTML5, CSS3, GitHub Pages</p>
+        <p>
+          <a href="https://maviscaresandnurses.co.za" target="_blank">Live Site</a> | 
+          <a href="https://mavis-lorraine.goatcounter.com" target="_blank">Live Demo</a>
+        </p>
+  </div>
+
+  <!-- BEST #2 - Project #16: Mavis Dashboard -->
+  <div class="project-card">
+    <h3>Project #16: Mavis Cares & Nurses Dashboard v1</h3>
+    <p><strong>The Problem:</strong> Caregivers needed a simple way to track patient vitals, tasks, and status updates in real time.</p>
+    <p><strong>The Solution:</strong> A responsive dashboard with patient list, add/delete patients, and status tracking for nurses.</p>
+    <p><strong>Tech Used:</strong> HTML5, CSS3, JavaScript, Vite, Tailwind, Deployed to Vercel</p>
+    <a href="https://mavis-cares-and-nurses-dashboard.vercel.app" target="_blank">Live Demo</a>
+    <a href="https://github.com/Lorraine-Lolo/mavis-cares-nurses-dashboard" target="_blank">View Code</a>
+  </div>
+
+  <!-- BEST #3 - Project #3: Mavis cares quote form - KEPT AS IS -->
+  <div class="project-card">
+    <h3>Project #3: WhatsApp Quote Form - Mavis Cares & Nurses</h3>
+    <p>Mobile-first form captures client details → opens WhatsApp with pre-filled message. Solves after-hours lead loss.</p>
+    <p><strong>Tech:</strong> HTML5, CSS3, Vanilla JavaScript, WhatsApp Click-to-Chat API</p>
+    <div class="project-links">
+   <a href="https://lorraine-lolo.github.io/Mavis-cares-quote-form/" target="_blank">Live Demo</a>
+  <a href="https://github.com/Lorraine-Lolo/Mavis-cares-quote-form" target="_blank">Code</a>
+    </div>
+  </div>
+
+  <!-- BEST #4 - Project #4: Quote Form + GA4 -->
+  <div class="project-card">
+    <h3>Project #4: WhatsApp Quote Form with Analytics</h3>
+    <p>Upgraded v1 to track form_start and whatsapp_click events in Google Analytics 4 for conversion tracking.</p>
+    <p><strong>Tech:</strong> HTML5, CSS3, Vanilla JavaScript, WhatsApp API, Google Analytics 4</p>
+    <div class="project-links">
+ <a href="https://lorraine-lolo.github.io/Mavis-cares-quote-form/" target="_blank">Live Demo</a>
+  <a href="https://github.com/Lorraine-Lolo/Mavis-cares-quote-form" target="_blank">Code</a>
+    </div>
+  </div>
+
+  <!-- BEST #5 - NEW Project #17: VA Tracker V2 -->
+  <div class="project-card">
+    <h3>Project #17: VA Tracker V2</h3>
+    <p><strong>The Problem:</strong> Virtual Assistants managing 5+ clients lose track of tasks, emails, and billable hours across messy spreadsheets.</p>
+    <p><strong>The Solution:</strong> Upgraded tracker - add clients, log tasks, track email counts, deadlines and hours. Manage clients, tasks, time and communication all in one dashboard. Saves in localStorage and exports .CSV for Excel / Google Sheets.</p>
+    <p><strong>Tech Used:</strong> HTML5, CSS3, JavaScript, DOM Manipulation, localStorage, CSV Export</p>
+    <p><a href="https://lorraine-lolo.github.io/VA-Client-Tracker-v1-/" target="_blank">View Live Project →</a> | <a href="https://github.com/Lorraine-Lolo/VA-Client-Tracker-v1-" target="_blank">GitHub Repo →</a></p>
+  </div>
+
+  <!-- Project #15: VA Tracker v1 -->
+  <div class="project-card">
+    <h3>Project #15: VA Client Tracker v1</h3>
+    <p><strong>The Problem:</strong> Virtual Assistants managing 5+ clients lose track of tasks, emails, and billable hours across messy spreadsheets.</p>
+    <p><strong>The Solution:</strong> A single-page dashboard to add clients, log tasks, track email counts, and hours. Saves everything in localStorage and exports a .CSV for Excel/Google Sheets.</p>
+    <p><strong>Tech Used:</strong> HTML5, CSS3, JavaScript, DOM Manipulation, localStorage, CSV Export</p>
+    <a href="https://lorraine-lolo.github.io/VA-Client-Tracker-v1-/" target="_blank">View Live Project →</a> | 
+    <a href="https://github.com/Lorraine-Lolo/VA-Client-Tracker-v1-" target="_blank">GitHub Repo →</a>
+  </div>
+
+  <!-- Project #14: Loadshedding -->
+  <div class="project-card">
+    <h3>Project #14: Loadshedding Scheduler v2</h3>
+    <p><strong>The Problem:</strong> Loadshedding schedules are scattered. People in Johannesburg South suburbs waste time checking multiple sites during outages.</p>
+    <p><strong>The Build:</strong> A live, mobile-first checker for Lenasia South, Lenasia North, and Eldorado Park. Search your suburb → get instant outage times. No login, no ads.</p>
+    <p><strong>Tech:</strong> HTML5, CSS3, JavaScript, Responsive Design. Deployed on GitHub Pages.</p>
+    <p><strong>Status:</strong> Mock project built to demonstrate API integration + mobile UX under real SA conditions.</p>
+    <a href="https://lorraine-lolo.github.io/Loadshedding-Scheduler-v2/" target="_blank">View Live Project →</a>
+  </div>
+
+  <!-- Project #13: Mini Shop Cart -->
+  <div class="project-card">
+    <h3>Project #13: Mini Shop Cart v1</h3>
+    <p>Responsive e-commerce cart with add/remove items, quantity updates, and live total calculation.</p>
+    <p><strong>Tech:</strong> HTML5, CSS3, JavaScript, DOM Manipulation</p>
+    <p><a href="https://lorraine-lolo.github.io/mini-shop-cart-v1/" target="_blank">Live Demo</a> | <a href="https://github.com/Lorraine-Lolo/mini-shop-cart-v1" target="_blank">Code</a></p>
+  </div>
+
+  <!-- Project #11: Faith In God -->
+  <div class="project-card">
+    <h3>Project #11: Faith In God Intl Ministries</h3>
+    <p>Responsive church website built for a local ministry with sermons, events, and donation integration.</p>
+    <p><strong>Tech:</strong> HTML5, CSS3, GitHub Pages</p>
+    <p>
+      <a href="https://lorraine-lolo.github.io/chosen-generation-assembly/" target="_blank">Live Site</a>
+      <a href="https://github.com/Lorraine-Lolo/chosen-generation-assembly" target="_blank">GitHub</a>
+    </p>
+  </div>
+    
+  <!-- Project #12: Purpose Driven Church -->
+  <div class="project-card">
+    <h3>Project #12: Purpose Driven Church - Faith In God Intl</h3>
+    <p>Responsive church website built from scratch with HTML, CSS & JavaScript. Features service times, sermon section, and contact form. Fully mobile-first design deployed on GitHub Pages.</p>
+    <p><strong>Tech:</strong> HTML5, CSS3, JavaScript, GitHub Pages</p>
+    <p><a href="https://lorraine-lolo.github.io/purpose-driven-church/">Live Site</a> | <a href="https://github.com/Lorraine-Lolo/purpose-driven-church">GitHub</a></p>
+  </div>
+
+  <!-- Project #6: WhatsApp Integration -->
+  <div class="project-card">
+    <h3>Project #6: Portfolio UX Update - WhatsApp Integration</h3>
+    <p>Added floating WhatsApp button with pre-filled message for instant client contact.</p>
+    <p><strong>Tech:</strong> HTML, CSS, WhatsApp API</p>
+    <div class="project-links">
+      <a href="https://maviscaresandnurses.co.za/" target="_blank">Live Demo</a>
+    </div>
+  </div>
+
+  <!-- Project #1: First Portfolio -->
   <div class="project-card">
     <h3>Project #1: Portfolio Website</h3>
     <p>First portfolio site built from scratch using HTML, CSS & GitHub Pages after PC 101 at BYU-Pathway. Zero prior coding experience.</p>
@@ -292,188 +385,81 @@ body {
     <p>Website concept for a Johannesburg restaurant. Mobile-first layout with local dishes, pricing, and cultural authenticity.</p>
     <p><strong>Tech:</strong> HTML5, CSS3, Google Fonts, CodePen</p>
     <div class="project-links">
-      
-   <a href="https://codepen.io/Lorraine-lolo/full/PwGMdyW" target="_blank">Live Demo</a>
-
-
-          
+      <a href="https://codepen.io/Lorraine-lolo/full/PwGMdyW" target="_blank">Live Demo</a>
     </div>
   </div>
 
-  <!-- Project #3: WhatsApp Quote Form v1 -->
-  <div class="project-card">
-    <h3>Project #3: WhatsApp Quote Form - Mavis Cares & Nurses</h3>
-    <p>Mobile-first form captures client details → opens WhatsApp with pre-filled message. Solves after-hours lead loss.</p>
-    <p><strong>Tech:</strong> HTML5, CSS3, Vanilla JavaScript, WhatsApp Click-to-Chat API</p>
-    <div class="project-links">
-   <a href="https://lorraine-lolo.github.io/Mavis-cares-quote-form/" target="_blank">Live Demo</a>
-  <a href="https://github.com/Lorraine-Lolo/Mavis-cares-quote-form" target="_blank">Code</a>
-    </div>
-  </div>
-
-  <!-- Project #4: WhatsApp Quote Form + GA4 -->
-  <div class="project-card">
-    <h3>Project #4: WhatsApp Quote Form with Analytics</h3>
-    <p>Upgraded v1 to track form_start and whatsapp_click events in Google Analytics 4 for conversion tracking.</p>
-    <p><strong>Tech:</strong> HTML5, CSS3, Vanilla JavaScript, WhatsApp API, Google Analytics 4</p>
-    <div class="project-links">
-      
- <a href="https://lorraine-lolo.github.io/Mavis-cares-quote-form/" target="_blank">Live Demo</a>
-  <a href="https://github.com/Lorraine-Lolo/Mavis-cares-quote-form" target="_blank">Code</a>
-    </div>
-  </div>
-
+  <!-- Project #5: CSS Animations -->
   <div class="project-card">
   <h3>Project #5: CSS Animations Showcase</h3>
   <p>A collection of pure CSS hover effects, loaders, and micro-interactions. No JavaScript needed.</p>
   <div class="demo-grid">
-    
     <div class="demo-card">
       <h4>Pulse Button</h4>
       <button class="btn-pulse">Hover Me</button>
     </div>
-
     <div class="demo-card">
       <h4>Loading Spinner</h4>
       <div class="spinner"></div>
     </div>
-
     <div class="demo-card">
       <h4>Card Flip</h4>
       <div class="flip-card">
         <div class="flip-card-inner">
-  <div class="flip-card-front">Front</div>
-  <div class="flip-card-back">Back</div>
-</div>
+          <div class="flip-card-front">Front</div>
+          <div class="flip-card-back">Back</div>
         </div>
       </div>
     </div>
-
     <div class="demo-card">
       <h4>Typing Text</h4>
       <p class="typing">Hello World...</p>
     </div>
-
     <div class="demo-card">
       <h4>Floating Icon</h4>
       <div class="floating">⚡</div>
     </div>
-
     <div class="demo-card">
       <h4>Glow Effect</h4>
       <div class="glow-box">Live</div>
     </div>
-
   </div>
-</div>
-  <!-- Project #6: Portfolio WhatsApp Integration -->
-  <div class="project-card">
-  <h3>Project #6: Portfolio UX Update - WhatsApp Integration</h3>
-  <p>Added floating WhatsApp button with pre-filled message for instant client contact.</p>
-  <p><strong>Tech:</strong> HTML, CSS, WhatsApp API</p>
-  <div class="project-links">
-
-    <a href="https://maviscaresandnurses.co.za/" target="_blank">Live Demo</a>
   </div>
-</div>
 
-  <!-- Project #7: Live SA Facts Ticker -->
+  <!-- Project #7: SA Facts Ticker -->
   <div class="project-card">
     <h3>Project #7: Live SA Facts Ticker 🇿🇦</h3>
     <p>Auto-rotating ticker shows a new SA fact every 8 seconds. Built with setInterval(), DOM manipulation, CSS transitions.</p>
     <p><strong>Tech:</strong> HTML, CSS, JavaScript, setInterval()</p>
-        <div class="project-links">
-    <a href="#sa-facts">Live Demo</a>
-<a href="https://github.com/Lorraine-Lolo/live-s-a-facts-ticker" target="_blank">GitHub</a>  
-      
+    <div class="project-links">
+      <a href="#sa-facts">Live Demo</a>
+      <a href="https://github.com/Lorraine-Lolo/live-s-a-facts-ticker" target="_blank">GitHub</a>  
     </div>
   </div>
 
-  <!-- Project #8: Live SA Time Clock -->
+  <!-- Project #8: SA Time Clock -->
   <div class="project-card">
     <h3>Project #8: Live SA Time Clock 🇿🇦</h3>
-        <div class="project-links">
-      
+    <div class="project-links">
       <a href="#sa-clock">Live Demo</a>
-<a href="https://github.com/Lorraine-Lolo/live-sa-time-clock" target="_blank">GitHub</a>
+      <a href="https://github.com/Lorraine-Lolo/live-sa-time-clock" target="_blank">GitHub</a>
     </div> 
   </div>
 
-  <!-- Project #9: Dark Mode Toggle -->
-   <div class="project-card">
+  <!-- Project #9: Dark Mode -->
+  <div class="project-card">
     <h3>Project #9: Dark Mode Toggle 🌙☀️</h3>
-     <p>Portfolio-wide dark mode with localStorage. Remembers user preference.</p>     <p><strong>Tech:</strong> HTML, CSS Variables, JavaScript, localStorage</p>
+     <p>Portfolio-wide dark mode with localStorage. Remembers user preference.</p>
+     <p><strong>Tech:</strong> HTML, CSS Variables, JavaScript, localStorage</p>
      <div class="project-links">
          <span class="live-badge">Already Live on Site ✨</span>
      </div>
-    
-    
-    
   </div>
-  </div>
-    <div class="project-card">
-    <h3>Project #10: Mavis Cares and Nurses</h3>
-        <p>Professional healthcare website with live booking system for home nursing services in Johannesburg.</p>
-        <p><strong>Tech:</strong> HTML5, CSS3, GitHub Pages</p>
-        <p>
-          <a href="https://maviscaresandnurses.co.za" target="_blank">Live Site</a> | 
-          <a href="https://mavis-lorraine.goatcounter.com" target="_blank">Live Demo</a>
-        </p>
-  </div> 
-<div class="project-card">
-        <h3>Project #11: Faith In God Intl Ministries</h3>
-        <p>
-        Responsive church website built for a local ministry with sermons, events, and donation integration.
-        </p>
-        <p><strong>Tech:</strong> HTML5, CSS3, GitHub Pages</p>
-        <p>
-        <a href="https://lorraine-lolo.github.io/chosen-generation-assembly/" target="_blank">Live Site</a>
-<a href="https://github.com/Lorraine-Lolo/chosen-generation-assembly" target="_blank">GitHub</a>
-        </p>
-</div>
-    
-   <div class="project-card">
-    <h3>Project #12: Purpose Driven Church - Faith In God Intl</h3>
-    <p>Responsive church website built from scratch with HTML, CSS & JavaScript. Features service times, sermon section, and contact form. Fully mobile-first design deployed on GitHub Pages.</p>
-    <p><strong>Tech:</strong> HTML5, CSS3, JavaScript, GitHub Pages</p>
-    <p><a href="https://lorraine-lolo.github.io/purpose-driven-church/">Live Site</a> | <a href="https://github.com/Lorraine-Lolo/purpose-driven-church">GitHub</a></p>
-</div> 
-    <div class="project-card">
-  <h3>Project #13: Mini Shop Cart v1</h3>
-  <p>Responsive e-commerce cart with add/remove items, quantity updates, and live total calculation.</p>
-  <p><strong>Tech:</strong> HTML5, CSS3, JavaScript, DOM Manipulation</p>
-  <p><a href="https://lorraine-lolo.github.io/mini-shop-cart-v1/" target="_blank">Live Demo</a> | <a href="https://github.com/Lorraine-lolo/mini-shop-cart-v1" target="_blank">Code</a></p>
-</div>
-    <!-- Project #14: Loadshedding Scheduler v2 -->
-<div class="project-card">
-  <h3>Project #14: Loadshedding Scheduler v2</h3>
-  <p><strong>The Problem:</strong> Loadshedding schedules are scattered. People in Johannesburg South suburbs waste time checking multiple sites during outages.</p>
-  <p><strong>The Build:</strong> A live, mobile-first checker for Lenasia South, Lenasia North, and Eldorado Park. Search your suburb → get instant outage times. No login, no ads.</p>
-  <p><strong>Tech:</strong> HTML5, CSS3, JavaScript, Responsive Design. Deployed on GitHub Pages.</p>
-  <p><strong>Status:</strong> Mock project built to demonstrate API integration + mobile UX under real SA conditions.</p>
-  <a href="https://lorraine-lolo.github.io/Loadshedding-Scheduler-v2/" target="_blank">View Live Project →</a>
-</div>
-    <div class="project-card">
-  <h3>Project #15: VA Client Tracker v1</h3>
-  <p><strong>The Problem:</strong> Virtual Assistants managing 5+ clients lose track of tasks, emails, and billable hours across messy spreadsheets.</p>
-  <p><strong>The Solution:</strong> A single-page dashboard to add clients, log tasks, track email counts, and hours. Saves everything in localStorage and exports a .CSV for Excel/Google Sheets.</p>
-  <p><strong>Tech Used:</strong> HTML5, CSS3, JavaScript, DOM Manipulation, localStorage, CSV Export</p>
-  <a href="https://lorraine-lolo.github.io/VA-Client-Tracker-v1-/" target="_blank">View Live Project →</a> | 
-  <a href="https://github.com/Lorraine-Lolo/VA-Client-Tracker-v1-" target="_blank">GitHub Repo →</a>
-</div>
-    <div class="project-card">
-<h3>Project #16: Mavis Cares & Nurses Dashboard v1</h3>
-<p><strong>The Problem:</strong> Caregivers needed a simple way to track patient vitals, tasks, and status updates in real time.</p>
-<p><strong>The Solution:</strong> A responsive dashboard with patient list, add/delete patients, and status tracking for nurses.</p>
-<p><strong>Tech Used:</strong> HTML5, CSS3, JavaScript, Vite, Tailwind, Deployed to Vercel</p>
-<a href="https://mavis-cares-and-nurses-dashboard.vercel.app" target="_blank">Live Demo</a>
-<a href="https://github.com/Lorraine-Lolo/mavis-cares-nurses-dashboard" target="_blank">View Code</a>
-</div>
+
 </section>
+<!-- === PROJECTS END === -->
 
-<!-- === PROJECTS #1-16 SECTION END === -->
-
-<!-- Project #7: Live SA Facts Ticker -->
+<!-- SA Facts Ticker -->
 <section id="sa-facts">
   <h3>🇿🇦 Did You Know?</h3>
   <p id="fact-text">South Africa has 11 official languages, the most of any country.</p>
@@ -510,12 +496,11 @@ setInterval(() => {
 }, 8000);
 </script>
     
-    <!-- Project #8: Live SA Time Clock -->
+<!-- SA Time Clock -->
 <section id="sa-clock">
   <h3>🇿🇦 South Africa</h3>
   <p id="sa-time">Loading time...</p>
   <p id="sa-date"></p>
-  
 </section>
 
 <style>
@@ -532,19 +517,18 @@ setInterval(() => {
 function updateSATime() {
   const now = new Date();
   const saTime = new Date(now.toLocaleString("en-US", {timeZone: "Africa/Johannesburg"}));
-  
   const timeStr = saTime.toLocaleTimeString('en-ZA', { hour: '2-digit', minute: '2-digit', second: '2-digit' });
   const dateStr = saTime.toLocaleDateString('en-ZA', { weekday: 'long', year: 'numeric', month: 'long', day: 'numeric' });
-  
   document.getElementById('sa-time').textContent = timeStr;
   document.getElementById('sa-date').textContent = dateStr;
-  
   const hour = saTime.getHours();
   const tip = document.getElementById('loadshedding-tip');
-  if (hour >= 18 && hour < 20) {
-    tip.textContent = "⚡ Peak hours: Keep devices charged";
-  } else {
-    tip.textContent = "";
+  if (tip) {
+    if (hour >= 18 && hour < 20) {
+      tip.textContent = "⚡ Peak hours: Keep devices charged";
+    } else {
+      tip.textContent = "";
+    }
   }
 }
 updateSATime();
@@ -571,14 +555,11 @@ setInterval(updateSATime, 1000);
     <!-- CTA Contact Section -->
 <section id="contact" style="padding: 60px 20px; background: #0a0a0a; border-top: 1px solid #222;">
   <div style="max-width: 600px; margin: 0 auto; text-align: center;">
-    
     <h2 style="font-size: 2rem; margin-bottom: 16px; color: #fff;">Ready to build your site?</h2>
-    
     <p style="font-size: 1.1rem; color: #aaa; margin-bottom: 24px; line-height: 1.6;">
       I build mobile-first websites + WhatsApp forms that get replies.<br>
       Based in Lenasia, I work with caregivers, clinics, churches & teachers across SA.
     </p>
-
     <div style="display: flex; gap: 12px; justify-content: center; flex-wrap: wrap; margin-bottom: 24px;">
       <a href="https://wa.me/27616185080?text=Hi%20Lorraine,%20I%20want%20a%20website%20quote" 
          target="_blank" 
@@ -591,11 +572,9 @@ setInterval(updateSATime, 1000);
         View GitHub
       </a>
     </div>
-
     <p style="font-size: 0.9rem; color: #666;">
       Typical projects: R2,500-R8,000 | 7-14 day turnaround | Free 15-min consult on WhatsApp
     </p>
-    
     <p style="font-size: 0.9rem; color: #666; margin-top: 12px;">
       +27 61 618 5080 | marangelorraine87@gmail.com
     </p>
@@ -605,11 +584,9 @@ setInterval(updateSATime, 1000);
 <a id="whatsapp-btn" href="https://wa.me/27616185080?text=Hi%20Lorraine!%20I%20saw%20your%20portfolio%20and%20wanted%20to%20connect." 
    target="_blank"
    style="position:fixed; bottom:20px; right:20px; z-index:1000;">
-   
   <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" 
        width="60" height="60" alt="Chat with Lorraine on WhatsApp">
 </a>
-    <!-- Project #9: Dark Mode Toggle -->
 <script>
 const toggle = document.getElementById('theme-toggle');
 const prefersDark = window.matchMedia('(prefers-color-scheme: dark)');
@@ -626,3 +603,5 @@ toggle.addEventListener('click', () => {
 </script>
 </body>
 </html>
+
+New one
